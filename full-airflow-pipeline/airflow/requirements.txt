@@ -1,0 +1,12 @@
+# =============================================================================
+# Airflow Python Dependencies
+# =============================================================================
+
+# PostgreSQL adapter
+psycopg2-binary==2.9.9
+
+# HTTP requests (for notifier integration)
+requests==2.31.0
+
+# Data validation (optional, for future enhancements)
+# pandas==2.1.4

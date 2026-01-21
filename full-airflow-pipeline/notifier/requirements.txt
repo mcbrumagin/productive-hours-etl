@@ -1,0 +1,12 @@
+# =============================================================================
+# Notifier Service Dependencies
+# =============================================================================
+
+# Web framework for API
+flask==3.0.0
+
+# HTTP client (for webhook integrations)
+requests==2.31.0
+
+# PostgreSQL (for logging alerts)
+psycopg2-binary==2.9.9

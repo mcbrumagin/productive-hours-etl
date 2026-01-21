@@ -1,0 +1,9 @@
+# Place your shyftoff_events.csv file in this directory
+# 
+# The ETL pipeline expects:
+#   ./data/shyftoff_events.csv
+#
+# CSV format:
+#   Done On,Extension,Action,Details
+#   2024-10-01T00:00:00.000,user123,ONLINE,None
+#   ...
