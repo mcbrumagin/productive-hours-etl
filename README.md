@@ -3,11 +3,11 @@
 ## Overview
 Using the provided CSV file design a pipeline that that converts the event data into a 30-minute
 interval data shape. With the following structure.
-
-Extension Interval Productive Hours
-ShyftOff 10/1/2024 10:00:00 AM 0.33
-ShyftOff 10/1/2024 10:30:00 AM 0.5
-
+```
+| Extension | Interval  | Productive Hours |
+| ShyftOff  | 10/1/2024 | 10:00:00 AM 0.33 |
+| ShyftOff  | 10/1/2024 | 10:30:00 AM 0.5  |
+```
 ## Requirements
 
 The natural key for the output structure is Extension + Interval Start. Each interval is constrained to be on the 0 or 30 for all hours of the day. Productive hours is the sum of time between events “Done On” when the “Action” is either: “REMVCEON” or “ONLINE”; or “OFFLINE” and “Detail” is “Backoffice”. All other events are not productive. Each row has a maximum productive hours value of 0.5.
