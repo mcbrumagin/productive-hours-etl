@@ -44,6 +44,4 @@ CSV format: "Done On","Extension","Action","Details"
 
 ## Robust Notifier Design
 
-Research Airflow notifier:
-https://airflow.apache.org/docs/apache-airflow/stable/howto/notifications.html
-
+Using Airflow: [notifier](full-airflow-pipeline/notifier)
