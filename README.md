@@ -27,7 +27,7 @@ CSV format: "Done On","Extension","Action","Details"
   - track ext + interval start for 00:00 or 30:00 (minutes)
     - maintain our own 30 minute interval clock from initial data time to final
     - we will query our sorted temp table for matching times
-      - >= xx:00:00 && < xx:30:00 OR >= xx:30:00 && < xx+1:00:00
+      - `>= xx:00:00 && < xx:30:00 OR >= xx:30:00 && < xx+1:00:00`
       - for all matching "Done On" times in range
         - with (Action REMVCEON OR ONLINE) OR (Action OFFLINE and Detail "Backoffice")
         - track start time for productive interval
